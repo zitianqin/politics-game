@@ -49,16 +49,6 @@ export default function ScreenLobby({ screen, startGame }: ScreenLobbyProps) {
           <h3 style={{ color: "var(--p2-dark)" }}>PLAYER 2</h3>
         </div>
       </div> */}
-
-      <div className="flex flex-col justify-center items-center gap-5">
-        <button className="btn" onClick={startGame}>
-          CREATE GAME
-        </button>
-
-        <button className="btn green-color" onClick={startGame}>
-          JOIN GAME
-        </button>
-      </div>
     </div>
   );
 }
